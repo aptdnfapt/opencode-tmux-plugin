@@ -1,0 +1,16 @@
+{
+  "name": "opencode-tmux",
+  "version": "1.0.0",
+  "description": "OpenCode plugin to change tmux window color on idle/busy state",
+  "main": "src/index.ts",
+  "type": "module",
+  "scripts": {
+    "build": "bun build src/index.ts --outdir dist --target bun"
+  },
+  "keywords": ["opencode", "plugin", "tmux"],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "@opencode-ai/plugin": "*"
+  }
+}
